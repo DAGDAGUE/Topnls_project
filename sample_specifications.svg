@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <text x="20" y="30" font-family="Arial" font-size="14" fill="black">Product Specifications</text>
+  <text x="20" y="60" font-family="Arial" font-size="12" fill="black">Number of ports: 24</text>
+  <text x="20" y="80" font-family="Arial" font-size="12" fill="black">Port type: RJ45</text>
+  <text x="20" y="100" font-family="Arial" font-size="12" fill="black">Speed: 1Gbps</text>
+  <text x="20" y="120" font-family="Arial" font-size="12" fill="black">Power consumption: 15W</text>
+  <text x="20" y="140" font-family="Arial" font-size="12" fill="black">Dimensions: 440 x 44 x 200 mm</text>
+  <text x="20" y="160" font-family="Arial" font-size="12" fill="black">Weight: 2.5 kg</text>
+  <text x="20" y="180" font-family="Arial" font-size="12" fill="black">Operating temperature: -10°C to 50°C</text>
+  <text x="20" y="200" font-family="Arial" font-size="12" fill="black">Humidity: 10% to 90%</text>
+  <text x="20" y="220" font-family="Arial" font-size="12" fill="black">Standards: IEEE 802.3</text>
+</svg> 

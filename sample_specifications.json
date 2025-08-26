@@ -1,0 +1,13 @@
+{
+  "Number of ports": "24",
+  "Port type": "RJ45",
+  "Speed": "1Gbps",
+  "Power consumption": "15W",
+  "Dimensions": "440 x 44 x 200 mm",
+  "Weight": "2.5 kg",
+  "Operating temperature": "-10°C to 50°C",
+  "Humidity": "10% to 90%",
+  "Standards": "IEEE 802.3",
+  "Protocols": "802.1Q VLAN, 802.1p QoS",
+  "Management": "Web-based, SNMP, Telnet"
+} 

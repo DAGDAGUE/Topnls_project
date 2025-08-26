@@ -1,0 +1,10 @@
++----+--------------+------------------------+------------+------------+
+| ID | Name         | Email                  | Country    | Join Date  |
++----+--------------+------------------------+------------+------------+
+| 1  | Alice Martin | alice.martin@email.com | France     | 2023-01-15 |
+| 2  | Omar Khaled  | omar.khaled@email.com  | Morocco    | 2022-11-03 |
+| 3  | Mia Johnson  | mia.j@email.com        | USA        | 2023-06-21 |
+| 4  | Kenji Sato   | kenji.sato@email.jp    | Japan      | 2024-02-10 |
+| 5  | Sofia Costa  | sofia.c@email.pt       | Portugal   | 2021-08-30 |
++----+--------------+------------------------+------------+------------+
+
